@@ -6,6 +6,13 @@ Capa propia: plugin **softnexus-sdd** — una sola puerta (`/sn`) que conduce to
 
 Especificación completa: `../METODOLOGIA-ESPECIFICACION.md` · Manual del equipo: `../MANUAL-NINOS.md`.
 
+## Versión 0.69.2
+
+- **Sellos R3 en First Class:** JD Toro (Juan Diego, líder del proyecto en Altum) también puede dar los
+  sellos de las tareas R3 de First Class, igual que el Operator: Sello 1, Sello 2, frase de merge y
+  veredicto de la historia. R4 y lo que toque otro frente siguen siendo solo del Operator. El mismo cambio
+  va en el maestro `softnexus-reglas` (R-23), que manda donde está instalado.
+
 ## Versión 0.69.1
 
 - **`fetch altum` acepta el número de la tarea:** `sn-sync fetch altum 548` (o `#548`) busca la tarea #548
