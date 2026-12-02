@@ -6,6 +6,12 @@ Capa propia: plugin **softnexus-sdd** — una sola puerta (`/sn`) que conduce to
 
 Especificación completa: `../METODOLOGIA-ESPECIFICACION.md` · Manual del equipo: `../MANUAL-NINOS.md`.
 
+## Versión 0.69.3
+
+- **Sellos R3 también en First Class Nacional:** la excepción de la 0.69.2 se extiende. JD Toro sella R3 en
+  First Class y en First Class Nacional, igual que el Operator. R4 y otro frente siguen siendo solo del
+  Operator. El mismo cambio va en el maestro `softnexus-reglas` (R-23).
+
 ## Versión 0.69.2
 
 - **Sellos R3 en First Class:** JD Toro (Juan Diego, líder del proyecto en Altum) también puede dar los

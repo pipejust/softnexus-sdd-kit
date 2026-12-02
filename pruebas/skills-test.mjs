@@ -47,9 +47,10 @@ check('sn-evidence pide la evidencia de interfaz de sn-ui', /`sn-ui` §5/.test(l
 // Protocolo de ejecución (0.69.0): /sn <ID> lo aplica sin pegarlo y la escala de tamaños es por horas.
 check('sn apunta al protocolo de ejecución y el archivo existe', /references\/protocolo-ejecucion\.md/.test(leer('sn', 'SKILL.md')) && existsSync(new URL('../plugin/references/protocolo-ejecucion.md', import.meta.url)));
 check('El protocolo trae la Fase 6 y la plantilla del veredicto', /## Fase 6/.test(readFileSync(new URL('../plugin/references/protocolo-ejecucion.md', import.meta.url), 'utf8')) && /Veredicto: CERRAR \| CORREGIR/.test(readFileSync(new URL('../plugin/references/protocolo-ejecucion.md', import.meta.url), 'utf8')));
-// Excepción de First Class (0.69.2): JD Toro también sella R3 en First Class; R4 y otros frentes, solo el Operator.
+// Excepción de First Class (0.69.2, Nacional desde 0.69.3): JD Toro también sella R3 en First Class y
+// First Class Nacional; R4 y otros frentes, solo el Operator.
 for (const [donde, texto] of [['protocolo', readFileSync(new URL('../plugin/references/protocolo-ejecucion.md', import.meta.url), 'utf8')], ['sn', leer('sn', 'SKILL.md')]]) {
-  check(`${donde}: JD Toro sella R3 en First Class`, /First Class[^\n]*JD Toro[^\n]*R3|JD Toro[^\n]*First Class[^\n]*R3/.test(texto));
+  check(`${donde}: JD Toro sella R3 en First Class y First Class Nacional`, /First Class y First Class Nacional[^\n]*JD Toro[^\n]*R3/.test(texto));
 }
 check('Sin la escala vieja de tamaños ni WIP = 1 en sn y sn-story', !/≤2h|8–16h|>16h|WIP = 1/.test(leer('sn', 'SKILL.md') + leer('sn-story', 'SKILL.md')));
 // Evidencia del proceso pausada (0.68.0): ningún paso del camino la exige; se reactiva con SN_EVIDENCIA=1.
